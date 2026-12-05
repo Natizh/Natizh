@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Natizh/Natizh/main/assets/profile-header.svg" width="100%" alt="Francesco Nativitati — hardware, software, and a lot of curiosity." />
-</p>
+<h1 align="center">Francesco Nativitati</h1>
 
 <p align="center">
   <strong>Third-year Computer Engineering student · Politecnico di Torino</strong><br>
@@ -11,7 +9,8 @@
   <a href="#research">Research</a> ·
   <a href="#projects">Projects</a> ·
   <a href="#open-source">Open source</a> ·
-  <a href="#toolbox">Toolbox</a>
+  <a href="#toolbox">Toolbox</a> ·
+  <a href="https://www.linkedin.com/in/nativitatifrancesco/">LinkedIn</a>
 </p>
 
 I'm Francesco. I like understanding how things work, then trying to make something useful with what I've learned. My interests are moving towards **electronics, embedded systems, and signals**, alongside the software projects I build for my own daily life.
@@ -47,11 +46,12 @@ My focus is on **clock distribution, SYSREF, skew, jitter, and phase coherence**
   </tr>
 </table>
 
-I define the product, requirements, interactions, and testing, and use **AI tools to turn those specifications into working implementations**. These projects have taught me to:
+I define the product, requirements, interactions, and testing, and use **AI agents to turn those specifications into working implementations**. Building these tools has also been a way to learn how to work with agents in practice:
 
 - **Make an idea precise:** turn “I wish this existed” into behaviour that can be built and checked.
-- **Judge the result:** question generated output, investigate mistakes, and verify that the whole workflow makes sense.
-- **Keep iterating:** daily use reveals rough edges that a successful demo can miss.
+- **Give agents useful context:** break work into clear tasks, explain constraints, and keep project decisions available across iterations.
+- **Coordinate and review their work:** manage the handoffs between tasks, question proposed changes, investigate mistakes, and check the result against the intended behaviour.
+- **Keep iterating:** use the tools in daily life, spot rough edges, and turn that feedback into the next round of work.
 
 The most satisfying part is seeing something I imagined become useful in an ordinary day.
 
@@ -63,6 +63,11 @@ The most satisfying part is seeing something I imagined become useful in an ordi
 | **[Digital Audio Crossover](https://github.com/Natizh/digital-crossover-dsp)** | A MATLAB comparison of FIR and IIR crossovers. A way to connect signal theory, phase and delay trade-offs, and my interest in sound systems. |
 | **[MacBook Air × Samsung T7](https://github.com/Natizh/Riser-MacbookAirM4-13)** | A printed SSD holder and rear riser for my laptop. A practical lesson in fit, tolerances, and what changes when a CAD model becomes a physical object. |
 | **[Instagram Gate](https://github.com/Natizh/Instagram-Gate)** | A personal Shortcuts and Scriptable workflow that adds a pause before scrolling. An experiment in shaping a habit with the tools already on my phone. |
+
+Also from my time in Shanghai, two other team projects:
+
+- **[PilotOps AI](https://github.com/hacktonpolitong/HacktonPOLITONG)** — a market-entry prototype built during the Shanghai International Hackathon 2026.
+- **[Beam Section Property Tool](https://github.com/BESPsoftware/beam-section-property-tool)** — a C++ tool for beam cross-section properties, developed as a group project for a Software Engineering course.
 
 ## Open source
 
