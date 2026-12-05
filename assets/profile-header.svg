@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Francesco Nativitati</title>
+  <desc id="desc">Hardware, software, and a lot of curiosity. An abstract pattern of coordinated signal traces.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101d30"/>
+      <stop offset="1" stop-color="#0a1422"/>
+    </linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#8ba4b8" opacity=".14"/>
+    </pattern>
+    <linearGradient id="trace" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#68dfc6" stop-opacity=".2"/>
+      <stop offset=".45" stop-color="#68dfc6"/>
+      <stop offset="1" stop-color="#68dfc6" stop-opacity=".65"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="1198" height="298" rx="20" fill="url(#background)" stroke="#263b50"/>
+  <rect x="660" y="30" width="510" height="240" fill="url(#grid)"/>
+  <rect x="54" y="45" width="28" height="4" rx="2" fill="#68dfc6"/>
+  <text x="94" y="52" fill="#9fb3c7" font-family="Arial, Helvetica, sans-serif" font-size="15" letter-spacing="3">ENGINEERING IN PROGRESS</text>
+  <g fill="#f2f6fa" font-family="Arial, Helvetica, sans-serif" font-size="60" font-weight="700" letter-spacing="-1.6">
+    <text x="51" y="133">Francesco</text>
+    <text x="51" y="201">Nativitati</text>
+  </g>
+  <text x="54" y="252" fill="#b7c9d9" font-family="Arial, Helvetica, sans-serif" font-size="21">hardware, software, and a lot of curiosity.</text>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M700 92H800L827 65H905L932 92H1135" stroke="#20384b" stroke-width="2"/>
+    <path d="M700 150H800L827 123H905L932 150H1135" stroke="#20384b" stroke-width="2"/>
+    <path d="M700 208H800L827 181H905L932 208H1135" stroke="#20384b" stroke-width="2"/>
+    <path d="M716 92H774V63H828V92H892V63H946V92H1115" stroke="url(#trace)" stroke-width="3"/>
+    <path d="M716 150H774V121H828V150H892V121H946V150H1115" stroke="url(#trace)" stroke-width="3"/>
+    <path d="M716 208H774V179H828V208H892V179H946V208H1115" stroke="url(#trace)" stroke-width="3"/>
+    <path d="M892 42V240" stroke="#f2bc78" stroke-width="1.5" stroke-dasharray="3 7" opacity=".7"/>
+  </g>
+  <g fill="#f2bc78">
+    <circle cx="892" cy="92" r="4"/>
+    <circle cx="892" cy="150" r="4"/>
+    <circle cx="892" cy="208" r="4"/>
+  </g>
+  <g fill="#68dfc6">
+    <circle cx="1115" cy="92" r="4"/>
+    <circle cx="1115" cy="150" r="4"/>
+    <circle cx="1115" cy="208" r="4"/>
+  </g>
+</svg>

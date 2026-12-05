@@ -1,82 +1,81 @@
-<h1 align="center">Francesco Nativitati</h1>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Natizh/Natizh/main/assets/profile-header.svg" width="100%" alt="Francesco Nativitati — hardware, software, and a lot of curiosity." />
+</p>
 
 <p align="center">
-  Computer Engineering student @ Politecnico di Torino<br>
+  <strong>Third-year Computer Engineering student · Politecnico di Torino</strong><br>
   PoliTong Double Degree · Tongji University
 </p>
 
 <p align="center">
-  electronics · computing · signals · whatever interesting comes next
+  <a href="#research">Research</a> ·
+  <a href="#projects">Projects</a> ·
+  <a href="#open-source">Open source</a> ·
+  <a href="#toolbox">Toolbox</a>
 </p>
 
----
+I'm Francesco. I like understanding how things work, then trying to make something useful with what I've learned. My interests are moving towards **electronics, embedded systems, and signals**, alongside the software projects I build for my own daily life.
 
-## About me
+Studying between Turin and Shanghai has been a good way to get used to unfamiliar places, different ways of thinking, and learning as I go. Longer term, I'd love to do research on computing hardware, photonics, or a technology I haven't come across yet.
 
-I'm a third-year Computer Engineering student, currently looking for an internship closer to **hardware and electronics**.
+## Research
 
-Software has been a big part of my studies and projects so far, but I'd like to spend some time on the other side of the computer: circuits, devices, signals, measurements, and the physical systems underneath all the abstraction.
+I'm currently doing a **curricular internship on FIREQ at Politecnico di Torino**, working on synchronization across multiple FPGA/RFSoC boards for quantum control and readout.
 
-I don't have a perfectly defined destination yet. Electronics is probably where I'm heading next, but I'm more interested in keeping that direction open than forcing myself into a specialization too early.
+My focus is on **clock distribution, SYSREF, skew, jitter, and phase coherence**: understanding what it takes for separate boards to behave as one coordinated system. It's an opportunity to connect what I've studied with the timing and measurement problems of real hardware.
 
-Long term, I'd love to end up doing research somewhere in the world on some frontier technology — photonics, graphene, AI, or something I haven't heard of yet.
+## Projects
 
-There are too many interesting things to learn and not nearly enough time to learn them all, so for now the plan is simple: **keep learning, put myself in unfamiliar situations, and get on interesting trains when they pass.**
+### The Easy projects
 
-## Selected work
+**I made these because I needed them.** EasyFlow and EasyTrack started with small frustrations in my own routine and became tools I'm happy to use and share.
 
-### [EasyFlow](https://github.com/Natizh/easyflow)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Natizh/EasyFlow"><img src="https://raw.githubusercontent.com/Natizh/EasyFlow/main/assets/brand/easyflow-mark.png" width="48" height="48" alt="EasyFlow icon" /></a>
+      <h3><a href="https://github.com/Natizh/EasyFlow">EasyFlow</a></h3>
+      <p><strong>A workspace at the edge of my Mac.</strong></p>
+      <p>Quick notes, active tasks, and their context, close to whatever I'm working on. A native macOS app with focused Apple Reminders sync.</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Natizh/EasyTrack"><img src="https://raw.githubusercontent.com/Natizh/EasyTrack/main/EasyTrack/Resources/Icon-60@3x.png" width="48" height="48" alt="EasyTrack icon" /></a>
+      <h3><a href="https://github.com/Natizh/EasyTrack">EasyTrack</a></h3>
+      <p><strong>A clearer picture of my spending.</strong></p>
+      <p>A native iPhone ledger for expenses, accounts, reimbursements, and everyday money decisions, with local storage and optional Shortcuts automations.</p>
+    </td>
+  </tr>
+</table>
 
-A native macOS workspace I wanted for myself and couldn't find.
+I define the product, requirements, interactions, and testing, and use **AI tools to turn those specifications into working implementations**. These projects have taught me to:
 
-I defined the product, behaviour, requirements, interaction model, UX and testing, then used AI tools to turn that specification into a working application.
+- **Make an idea precise:** turn “I wish this existed” into behaviour that can be built and checked.
+- **Judge the result:** question generated output, investigate mistakes, and verify that the whole workflow makes sense.
+- **Keep iterating:** daily use reveals rough edges that a successful demo can miss.
 
-More than a coding exercise, it became an experiment in how software can be built when implementation is no longer the only difficult part.
+The most satisfying part is seeing something I imagined become useful in an ordinary day.
 
-### [InCampus](https://github.com/InCampus-dev/InCampusApp)
+### More things I've explored
 
-A Software Engineering project developed with a four-person team at Tongji University, starting from an idea that came up living the campus life in China.
-
-Alongside the technical work I had a coordination role: keeping the different parts of the project aligned, helping turn open questions into concrete decisions, and making sure the work moved forward as one coherent product rather than a collection of separate tasks.
-
-I worked across requirements, architecture, documentation, backend/mobile integration, testing, moderation and administration flows, and the final demo.
-
-### [Digital Audio Crossover](https://github.com/Natizh/digital-crossover-dsp)
-
-A MATLAB project comparing FIR and IIR digital crossovers, including reconstruction, delay behaviour, audio processing and experimental analysis.
-
-It also happens to connect engineering with one of the things I enjoy outside university: **sound and sound systems**.
-
-There is something satisfying about studying a signal on a screen and then being able to hear the consequences.
+| Project | What it explores · What I took from it |
+| :--- | :--- |
+| **[InCampus](https://github.com/InCampus-dev/InCampusApp)** | A campus-life app developed by a four-person team at Tongji. Turning an idea into a shared product taught me about coordination, requirements, and keeping the parts of a system aligned. |
+| **[Digital Audio Crossover](https://github.com/Natizh/digital-crossover-dsp)** | A MATLAB comparison of FIR and IIR crossovers. A way to connect signal theory, phase and delay trade-offs, and my interest in sound systems. |
+| **[MacBook Air × Samsung T7](https://github.com/Natizh/Riser-MacbookAirM4-13)** | A printed SSD holder and rear riser for my laptop. A practical lesson in fit, tolerances, and what changes when a CAD model becomes a physical object. |
+| **[Instagram Gate](https://github.com/Natizh/Instagram-Gate)** | A personal Shortcuts and Scriptable workflow that adds a pause before scrolling. An experiment in shaping a habit with the tools already on my phone. |
 
 ## Open source
 
-I occasionally contribute when I find something useful, broken, or simply interesting enough to dig into.
+I believe in **open source**: being able to inspect, learn from, adapt, and improve the tools we use. I share my own projects in that spirit and have also contributed to other projects, including **[OmniRoute](https://github.com/cheaper-inference/OmniRoute)**.
 
-One recent contribution was merged into **OmniRoute**, where I restored and synchronized the project's Italian documentation with the current upstream version.
+## Toolbox
 
-## Things I've worked with
+Across my studies and projects:
 
 `C` · `Python` · `MATLAB` · `Assembly` · `TypeScript`  
 `Node.js` · `PostgreSQL` · `React Native` · `Expo`  
-`Git` · `GitHub` · `Linux`
-
-These are things I've used, not percentages of my personality.
-
-## A small note on coding
-
-Like many Computer Engineering students, I eventually wondered how much sense it still made to spend years becoming exceptionally good at writing code.
-
-I took that question a little more literally than most and consciously stopped treating **writing code itself** as a skill I needed to optimize.
-
-That doesn't mean avoiding it. I can read, understand and work with different languages, and I'll use code whenever it is the right tool. I just care more about understanding the system, defining the problem, making good technical choices and knowing whether the result actually works.
-
-In an era where generating code is becoming increasingly cheap, I'd rather spend more of my limited time on the parts of engineering that are harder to outsource.
-
-Whether that turns out to be a brilliant decision or a terrible one is still an open experiment.
+`Git` · `Linux` · `CAD & 3D printing`
 
 ---
 
-<p align="center">
-  learning as much as possible before there is time to specialize
-</p>
+<p align="center"><sub>Curious about what's underneath the abstraction — and what I could build with it.</sub></p>
